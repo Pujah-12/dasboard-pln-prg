@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Monitoring PLN</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Dashboard Monitoring PLN</h1>
+
+<div class="grid">
+  <div class="card">
+    <h3>Data per Bulan</h3>
+    <canvas id="chartBulan"></canvas>
+  </div>
+
+  <div class="card">
+    <h3>Data per ULP</h3>
+    <canvas id="chartULP"></canvas>
+  </div>
+
+  <div class="card">
+    <h3>Data per Petugas</h3>
+    <canvas id="chartPetugas"></canvas>
+  </div>
+
+  <div class="card">
+    <h3>Distribusi Phasa</h3>
+    <canvas id="chartPhasa"></canvas>
+  </div>
+
+  <div class="card">
+    <h3>Petugas Teraktif per Tanggal</h3>
+    <canvas id="chartTanggal"></canvas>
+  </div>
+</div>
+
+<h2>Data Lengkap</h2>
+
+<input type="text" id="searchInput" placeholder="Cari data..." onkeyup="searchTable()">
+
+<div class="table-container">
+  <table id="dataTable">
+    <thead></thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
